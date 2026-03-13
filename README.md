@@ -114,6 +114,3 @@ if (password_verify($password, $user['password'])) {
 🌐 Register: http://localhost/login-app/register.php
 🌐 Login:   http://localhost/login-app/login.php
 
-**Next repo?** (db-search, api-search, spa-ajax) 
-
-**OR** ready for **quiz prep**? (All projects DONE = 125/125 marks!) 🏆
